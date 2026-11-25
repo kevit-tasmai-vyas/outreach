@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -29,11 +30,11 @@
   <main class="container">
 
     <div class="page-top">
-      <h1>Add / Edit Contact</h1>
+      <h1 id="form-title">Add / Edit Contact</h1>
     </div>
 
     <div class="card small-card">
-      <form id="contact-form" action="contact-details.html" method="get">
+      <form id="contact-form">
 
         <div class="form-group">
           <label for="name">Name</label>
@@ -62,6 +63,8 @@
           <small>Separate tags with commas, e.g. customers, vip</small>
         </div>
 
+        <p id="message" class="error-message"></p>
+
         <div class="form-buttons">
           <button type="submit" class="btn btn-blue">Save</button>
           <a href="contacts.html" class="btn btn-gray">Cancel</a>
@@ -72,5 +75,6 @@
 
   </main>
 
+  <script type="module" src="js/contact-form.js"></script>
 </body>
 </html>

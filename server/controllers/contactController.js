@@ -34,6 +34,23 @@ const handleError = (res, error) => {
   res.status(500).json({ message: "Server error", error: error.message });
 };
 
+// GET /api/contacts/tags/top
+export const getTopTags = async (req, res) => {
+  try {
+    const tags = await Contact.aggregate([
+      { $unwind: "$tags" },                                  // one row per tag
+      { $group: { _id: "$tags", count: { $sum: 1 } } },      // count each tag
+      { $sort: { count: -1, _id: 1 } },                      // highest first
+      { $limit: 5 },                                         // keep 5
+      { $project: { _id: 0, tag: "$_id", count: 1 } },       // rename _id to tag
+    ]);
+
+    res.status(200).json(tags);
+  } catch (error) {
+    handleError(res, error);
+  }
+};
+
 // GET /api/contacts?page=1&limit=10
 export const getContacts = async (req, res) => {
   try {

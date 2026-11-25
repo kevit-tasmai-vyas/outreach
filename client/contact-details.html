@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -34,29 +35,32 @@
     </div>
 
     <div class="card small-card">
+      <p id="message" class="error-message"></p>
+
+      <img id="contact-image" class="contact-photo-big" src="" alt="Contact photo">
+
       <dl class="details-list">
         <dt>Name</dt>
-        <dd>Riya Shah</dd>
+        <dd id="detail-name"></dd>
 
         <dt>Phone</dt>
-        <dd>9876543210</dd>
+        <dd id="detail-phone"></dd>
 
         <dt>Email</dt>
-        <dd>riya@example.com</dd>
+        <dd id="detail-email"></dd>
 
         <dt>Tags</dt>
-        <dd><span class="tag">customers</span> <span class="tag">vip</span></dd>
+        <dd id="detail-tags"></dd>
       </dl>
 
       <div class="buttons">
-        <a href="contact-form.html" class="btn btn-blue">Edit</a>
-        <form action="contacts.html" method="get">
-          <button type="submit" class="btn btn-red">Delete</button>
-        </form>
+        <a href="contact-form.html" class="btn btn-blue" id="edit-link">Edit</a>
+        <button type="button" class="btn btn-red" id="delete-button">Delete</button>
       </div>
     </div>
 
   </main>
 
+  <script type="module" src="js/contact-details.js"></script>
 </body>
 </html>
