@@ -1,6 +1,6 @@
 import { Schema, model } from "mongoose";
 
-export const DEFAULT_IMAGE = "../../assets/images/profile_default.jpeg";
+export const DEFAULT_IMAGE = "";
 
 const contactSchema = new Schema(
   {
