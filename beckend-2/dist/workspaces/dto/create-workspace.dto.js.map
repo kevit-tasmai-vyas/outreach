@@ -1,0 +1,1 @@
+{"version":3,"file":"create-workspace.dto.js","sourceRoot":"","sources":["../../../src/workspaces/dto/create-workspace.dto.ts"],"names":[],"mappings":";;;;;;;;;AAAA,OAAO,EAAE,UAAU,EAAE,UAAU,EAAE,QAAQ,EAAE,MAAM,iBAAiB,CAAC;AAEnE,MAAM,OAAO,kBAAkB;IAG7B,IAAI,CAAS;IAIb,WAAW,CAAU;CACtB;AALC;IAFC,QAAQ,EAAE;IACV,UAAU,EAAE;;gDACA;AAIb;IAFC,UAAU,EAAE;IACZ,QAAQ,EAAE;;uDACU"}

@@ -3,23 +3,19 @@ import { ConfigModule, ConfigService } from '@nestjs/config';
 import { MongooseModule } from '@nestjs/mongoose';
 import { AppController } from './app.controller.js';
 import { AppService } from './app.service.js';
-import { AdminModule } from './admin/admin.module.js';
 import { AuthModule } from './auth/auth.module.js';
 import { WorkspaceUsersModule } from './workspaces/workspace-users/workspace-users.module.js';
 import { WorkspacesModule } from './workspaces/workspaces.module.js';
-import { AuthController } from './auth.controller.js';
-import { WorkspaceUserController } from './workspaces/workspace-users/workspace-user.controller.js';
 import 'dotenv/config';
 
 @Module({
   imports: [
-    MongooseModule.forRoot(process.env.MONGO_URI),
-    AdminModule,
+    MongooseModule.forRoot(process.env.MONGO_URI!),
     AuthModule,
     WorkspaceUsersModule,
     WorkspacesModule
   ],
-  controllers: [AppController, AuthController, WorkspaceUserController],
+  controllers: [AppController],
   providers: [AppService],
 })
 export class AppModule {}
